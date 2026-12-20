@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supply-chain-optimization"
+version = "1.0.0"
+description = "Dependency-free supply chain optimization platform: inventory, forecasting, routing, procurement, MRP, risk, simulation"
+authors = [{ name = "Ammar" }]
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+supply-chain = "supply_chain.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
