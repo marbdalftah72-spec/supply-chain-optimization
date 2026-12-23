@@ -36,7 +36,7 @@ Python standard library only. No external services, no network.
 ## Quick start
 
 ```bash
-cd project33-supply-chain-optimization
+cd supply-chain-optimization
 PYTHONPATH=src python3 -m supply_chain.cli --help
 PYTHONPATH=src python3 -m supply_chain.cli demo
 PYTHONPATH=src python3 -m supply_chain.cli eoq --demand 12000 --order-cost 75 --holding-cost 2.5
